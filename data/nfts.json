@@ -10,8 +10,17 @@
       "name": "Mini Faces"
     }
   ],
-  "lastUpdated": "2026-12-25T15:30:10.743Z",
+  "lastUpdated": "2026-12-25T21:08:47.647Z",
   "items": [
+    {
+      "id": "8Qs9UJRu4z8RyqoG5Zztm5drU7JB21sofQUhZF6LceZn",
+      "name": "Mini Toad #22",
+      "image": "https://ipfs.io/ipfs/QmX4UGy3CNdXos3qeCPThFSUq92sX3gDaZL7WZP4bGN8Mp",
+      "mallowUrl": "https://mallow.art/artwork/8Qs9UJRu4z8RyqoG5Zztm5drU7JB21sofQUhZF6LceZn",
+      "collection": "Mini Toads",
+      "collectionId": "AE3o4tmcnLHAX1PSSMsRLLnxV3eXAoidXnM7kXwS6cp5",
+      "addedAt": 1798232927225
+    },
     {
       "id": "EK47tqZ5CftMuHjgmKMDCcgVDkhwbFAGfJbZJqSbgs6G",
       "name": "Mini Toad #21",
